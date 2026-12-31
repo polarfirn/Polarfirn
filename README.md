@@ -24,30 +24,51 @@
 
 ---
 
+## Yuki, dein kleiner Helfer
+
+Frag einfach: **„Warum ist mein PC langsam?“**, **„Mach alles Empfohlene“** oder **„Räum auf“**. Yuki schaut nach, fragt bei Bedarf und erledigt es. „Rückgängig“ nimmt die letzte Änderung zurück.
+
+- **Kennt nur deinen PC.** Yuki hat eine feste Liste von Aufgaben und kann nichts anderes. Tricks helfen nicht.
+- **Läuft auf deinem PC.** Keine Cloud, kein Konto.
+- **Hört auf den Namen, wenn du willst.** Von Haus aus ist das Mikrofon aus. Schaltest du es ein, lädt Polarfirn einmal etwa 60 MB. Ton wird nicht gespeichert und nicht verschickt.
+- **Stört nicht beim Spielen.** Eine kleine Karte unten rechts zeigt, was Yuki versteht.
+
+<div align="center">
+<img src="assets/yuki.png" alt="Yuki findet heraus, was den PC bremst" width="88%" />
+</div>
+
+---
+
 ## Was es kann
 
 | | |
 |---|---|
-| 🎮 **Game Mode** | Erkennt Spiele und startet von selbst. Pausiert Programme im Hintergrund und stellt danach alles zurück. Anti‑Cheat, Audio, Grafiktreiber und Launcher bleiben unangetastet. |
-| 🚀 **Speed Check** | Findet, was Spiele bremst: zu niedrige Bildwiederholrate, langsames Kabel, falsche Buchse, RAM ohne Profil, Windows‑Einstellungen. Behebt per Klick, was per Software geht. |
-| 🖥️ **Grafik** | Auslastung, Speicher und Temperatur, 3D‑Benchmark und Profile für mehr FPS. |
-| 🛡️ **Privacy** | Schaltet Telemetrie, Werbe‑ID, Aktivitätsverlauf, KI‑Funktionen und mehr ab. |
-| 🧹 **Aufräumen** | Temp‑Dateien, Update‑Cache, Papierkorb und vorinstallierte Apps. Dazu eine Karte der größten Platzfresser. |
+| 🎮 **Spielemodus** | Erkennt Spiele und startet von selbst. Bremst Programme im Hintergrund und stellt danach alles zurück. Anti‑Cheat, Ton und Grafiktreiber bleiben unangetastet. |
+| 🚀 **Was bremst?** | Findet zu niedrige Hertz, langsame Kabel, falsche Buchsen, RAM ohne Profil und mehr. Behebt per Klick, was per Software geht. |
+| 🖥️ **Grafik** | Auslastung, Temperatur, Belastungstest und Einstellungen passend zu deiner Karte. |
+| 🛡️ **Privatsphäre** | Schaltet Telemetrie, Werbung, KI‑Funktionen und mehr ab. Bei jedem Schalter steht, was er bewirkt. |
+| 🪟 **Windows** | Auflösung, Hertz, Dateiendungen, Schutz und Windows‑Updates an einem Ort. |
+| 🧹 **Aufräumen** | Temp‑Dateien und alte Caches, auf Wunsch von selbst nach Plan. Dazu eine Karte der größten Platzfresser. |
+| ⚙️ **System** | Prozesse mit Tipps, Autostart, Dienste und Treiber. Fehlercodes in einfachen Worten. |
 | 🌐 **Netzwerk** | Zeigt, wo es hakt, und wechselt den DNS‑Server. |
-| ⚙️ **System** | Prozesse, Dienste, Autostart und Treiber. |
-| ⏪ **Rückgängig** | Änderungen an Einstellungen landen im Verlauf und lassen sich zurücknehmen. |
+| 🎨 **Dein Look** | Fünf Farben mit eigener Landschaft oder dein eigenes Hintergrundbild. |
+| ⏪ **Rückgängig** | Änderungen an Einstellungen stehen unter „Backups“ und lassen sich zurücknehmen. |
+
+Auf **Deutsch** und **Englisch**.
 
 <div align="center">
-<img src="assets/gpu.png" alt="Grafik und Speed Check" width="88%" />
+<img src="assets/gpu.png" alt="Was bremst dich?" width="88%" />
 <br/><br/>
-<img src="assets/privacy.png" alt="Privacy" width="88%" />
+<img src="assets/privacy.png" alt="Privatsphäre" width="88%" />
+<br/><br/>
+<img src="assets/windows.png" alt="Windows-Einstellungen an einem Ort" width="88%" />
 </div>
 
 ---
 
 ## Läuft im Hintergrund
 
-Polarfirn startet mit Windows und bleibt neben der Uhr, auch wenn das Fenster zu ist. Den Autostart kannst du in den Einstellungen abschalten. **Quit** im Symbol neben der Uhr beendet alles.
+Polarfirn startet mit Windows und bleibt neben der Uhr, auch wenn das Fenster zu ist. Beides kannst du in den Einstellungen abschalten. **Beenden** im Symbol neben der Uhr stoppt alles.
 
 ---
 
@@ -57,7 +78,7 @@ Polarfirn startet mit Windows und bleibt neben der Uhr, auch wenn das Fenster zu
 2. Doppelklick. Die `.exe` ist nicht signiert, deshalb kann **SmartScreen** warnen: **Weitere Informationen → Trotzdem ausführen**.
 3. Die Abfrage nach Adminrechten bestätigen. Ohne sie kann Polarfirn keine Windows‑Einstellungen ändern.
 
-**Updates:** in der App unter **Settings → Updates**. Polarfirn lädt nur von dieser Seite und prüft die Prüfsumme.
+**Updates:** in der App unter **Einstellungen → Updates**. Polarfirn lädt nur von dieser Seite und prüft die Prüfsumme.
 
 ---
 
@@ -65,7 +86,12 @@ Polarfirn startet mit Windows und bleibt neben der Uhr, auch wenn das Fenster zu
 
 **Kostet das was?** Nein. Kein Abo, keine Pro‑Version.
 
-**Sammelt Polarfirn Daten?** Nein. Die App fragt nur hier auf GitHub nach Updates, und der Netzwerktest pingt bekannte Server an. Alte Versionen (bis 0.3.8) haben sich beim Start beim Entwickler angemeldet. Das ist seit 0.5.0 komplett entfernt.
+**Sammelt Polarfirn Daten?** Nein. Ins Internet geht die App nur dafür:
+- nachsehen, ob es hier auf GitHub ein Update gibt
+- das Sprachpaket laden, falls du Yuki zuhören lässt
+- Netzwerktest und Treibersuche, wenn du sie startest
+
+Alte Versionen (bis 0.3.8) haben sich beim Start beim Entwickler angemeldet. Das ist seit 0.5.0 komplett entfernt.
 
 **Warnt mein Virenscanner?** Das kann passieren: Die Datei ist nicht signiert, und Tuning‑Tools ändern Windows‑Einstellungen. Die Prüfsumme (SHA‑256) steht in der `update-dist.json` bei jedem Release.
 
@@ -74,5 +100,5 @@ Polarfirn startet mit Windows und bleibt neben der Uhr, auch wenn das Fenster zu
 ---
 
 <div align="center">
-<sub>Hier liegen nur die fertigen Versionen. Der Quellcode ist privat.</sub>
+<sub>Hier liegen nur die fertigen Versionen. Der Quellcode ist privat. · <a href="NUTZUNGSBEDINGUNGEN.md">Nutzungsbedingungen</a></sub>
 </div>
