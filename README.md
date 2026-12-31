@@ -1,108 +1,78 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Zenith" width="100%" />
+<img src="assets/banner.png" alt="Polarfirn" width="100%" />
 
 <br/>
 
-**Ein schnelles, aufgeräumtes Windows‑Tuning‑ & Privacy‑Tool — ohne Abo, ohne Werbung, ohne Cloud.**
+**Ein aufgeräumtes Tuning‑ und Privacy‑Tool für Windows. Ohne Abo, ohne Werbung, ohne Konto.**
 
-[![Release](https://img.shields.io/github/v/release/Liamro11/Zenith?label=Version&color=35B6F6&style=for-the-badge)](https://github.com/Liamro11/Zenith/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Liamro11/Zenith/total?label=Downloads&color=35B6F6&style=for-the-badge)](https://github.com/Liamro11/Zenith/releases)
-![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-35B6F6?style=for-the-badge&logo=windows)
-![No subscription](https://img.shields.io/badge/100%25-kostenlos-2ecc71?style=for-the-badge)
+[![Release](https://img.shields.io/github/v/release/Liamro11/Polarfirn?label=Version&color=4CC9F5&style=for-the-badge)](https://github.com/Liamro11/Polarfirn/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Liamro11/Polarfirn/total?label=Downloads&color=5EEBB5&style=for-the-badge)](https://github.com/Liamro11/Polarfirn/releases)
+![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-A98BFF?style=for-the-badge)
 
-### [⬇️  Download — Zenith für Windows](https://github.com/Liamro11/Zenith/releases/latest/download/Zenith-dist.exe)
+### [⬇️  Polarfirn für Windows herunterladen](https://github.com/Liamro11/Polarfirn/releases/latest/download/Zenith-dist.exe)
 
-<sub>Eine einzige `.exe` · kein Installer · keine .NET‑Runtime nötig · updatet sich selbst</sub>
+<sub>Eine einzige `.exe` · kein Installer · keine .NET‑Runtime nötig</sub>
 
 </div>
 
----
-
-## Was ist Zenith?
-
-Zenith bündelt die Dinge, für die man sonst fünf verschiedene Tools (oder ein Abo) braucht, in **einer sauberen App**: mehr FPS beim Zocken, weniger Telemetrie, aufgeräumte Platte, entschlacktes Windows — alles **umkehrbar** und mit einem **Sicherheitsnetz**.
+> **Neuer Name:** Polarfirn hieß früher **Zenith**. Die Datei heißt beim Download noch `Zenith-dist.exe`, damit alte Versionen ihr Update finden. Einstellungen und Verlauf werden übernommen.
 
 <div align="center">
-<img src="assets/overview.png" alt="Dashboard" width="88%" />
+<img src="assets/overview.png" alt="Startseite" width="88%" />
 </div>
 
 ---
 
-## Features
+## Was es kann
 
-| Modul | Was es macht |
+| | |
 |---|---|
-| 🎮 **Game Mode** | Pausiert/drosselt Hintergrund‑Apps & ‑Dienste, schaltet den Energieplan um — und stellt beim Beenden alles zurück. Anti‑Cheat, Audio, GPU‑Treiber & Launcher werden **nie** angefasst. |
-| 🎚️ **GPU** | GPU‑Infos & Live‑Auslastung (inkl. VRAM), ein echter 3D‑Benchmark mit wählbarer Länge & Intensität (Avg‑, 1 %‑ & 0,1 %‑Low‑FPS) und FPS‑Profile (Competitive / Balanced / Light). Kann die App auf Laptops auf die **dedizierte GPU** zwingen. |
-| 🛡️ **Privacy** | Schaltet Telemetrie, Werbe‑ID, Aktivitätsverlauf, Game‑Bar‑Overlay u. v. m. ab. |
-| 🧹 **Cleanup & Cache** | Temp‑Dateien, Update‑Cache und Papierkorb — zeigt vorher, was freigeräumt wird. |
-| 💽 **Disk Analyzer** | Findet die größten Platzfresser auf der Platte. |
-| ⚙️ **Process Manager** | Prozesse ansehen, Priorität/Affinität setzen, beenden. |
-| 🧩 **Drivers** | Vollständiges Treiber‑Inventar nach Kategorie + Suche nach Updates — rein über Windows‑Bordmittel. |
-| 📦 **Debloat** | Entfernt vorinstallierten Windows‑Ballast. |
-| 🔧 **Services** | Windows‑Dienste gezielt steuern. |
-| ⏪ **Backups / Revert** | Jede Änderung landet im Journal und lässt sich zurücknehmen. |
+| 🎮 **Game Mode** | Erkennt Spiele und startet von selbst. Pausiert Programme im Hintergrund und stellt danach alles zurück. Anti‑Cheat, Audio, Grafiktreiber und Launcher bleiben unangetastet. |
+| 🚀 **Speed Check** | Findet, was Spiele bremst: zu niedrige Bildwiederholrate, langsames Kabel, falsche Buchse, RAM ohne Profil, Windows‑Einstellungen. Behebt per Klick, was per Software geht. |
+| 🖥️ **Grafik** | Auslastung, Speicher und Temperatur, 3D‑Benchmark und Profile für mehr FPS. |
+| 🛡️ **Privacy** | Schaltet Telemetrie, Werbe‑ID, Aktivitätsverlauf, KI‑Funktionen und mehr ab. |
+| 🧹 **Aufräumen** | Temp‑Dateien, Update‑Cache, Papierkorb und vorinstallierte Apps. Dazu eine Karte der größten Platzfresser. |
+| 🌐 **Netzwerk** | Zeigt, wo es hakt, und wechselt den DNS‑Server. |
+| ⚙️ **System** | Prozesse, Dienste, Autostart und Treiber. |
+| ⏪ **Rückgängig** | Änderungen an Einstellungen landen im Verlauf und lassen sich zurücknehmen. |
 
 <div align="center">
-<img src="assets/gamemode.png" alt="Game Mode" width="88%" />
-</div>
-
-<br/>
-
-<div align="center">
-<img src="assets/gpu.png" alt="GPU & Benchmark" width="88%" />
-</div>
-
-<br/>
-
-<div align="center">
-<img src="assets/drivers.png" alt="Drivers" width="88%" />
+<img src="assets/gpu.png" alt="Grafik und Speed Check" width="88%" />
+<br/><br/>
+<img src="assets/privacy.png" alt="Privacy" width="88%" />
 </div>
 
 ---
 
-## Sicherheit zuerst
+## Läuft im Hintergrund
 
-- **Alles umkehrbar.** Jede Registry‑/Dienst‑Änderung wird mit dem vorherigen Wert ins **Journal** geschrieben — ein Klick stellt sie zurück.
-- **Harte Schutzliste.** Im Game Mode sind Anti‑Cheat, Audio‑/GPU‑Stack, Security‑Software, Windows‑Shell und Game‑Launcher gesperrt und werden nie gedrosselt.
-- **Restore‑Point.** Lege vor großen Tweaks einen Windows‑Wiederherstellungspunkt an — direkt aus der App.
-
----
-
-## Rollen & Rechte
-
-Mehrere Leute am selben PC? Zenith kennt **Owner**, **Operator** und **Viewer**. Der Owner legt in einer übersichtlichen Matrix fest, **welche Rolle welches Tool** benutzen darf.
-
-<div align="center">
-<img src="assets/permissions.png" alt="Permissions" width="88%" />
-</div>
+Polarfirn startet mit Windows und bleibt neben der Uhr, auch wenn das Fenster zu ist. Den Autostart kannst du in den Einstellungen abschalten. **Quit** im Symbol neben der Uhr beendet alles.
 
 ---
 
 ## Installation
 
-1. **[Zenith herunterladen](https://github.com/Liamro11/Zenith/releases/latest/download/Zenith-dist.exe)**
-2. Doppelklick. Kommt **SmartScreen** („Der Computer wurde geschützt"), dann: **Weitere Informationen → Trotzdem ausführen** (die `.exe` ist nur nicht signiert).
-3. **UAC** mit „Ja" bestätigen (Zenith braucht Adminrechte, um tweaken zu können).
-4. Fertig — kein Installer, keine .NET‑Runtime nötig.
+1. **[Polarfirn herunterladen](https://github.com/Liamro11/Polarfirn/releases/latest/download/Zenith-dist.exe)**
+2. Doppelklick. Die `.exe` ist nicht signiert, deshalb kann **SmartScreen** warnen: **Weitere Informationen → Trotzdem ausführen**.
+3. Die Abfrage nach Adminrechten bestätigen. Ohne sie kann Polarfirn keine Windows‑Einstellungen ändern.
 
-> 💡 **Updates:** In der App unter **Updates → „Check for updates"**. Zenith lädt die neue Version, prüft die Prüfsumme und startet sich neu. Kein manuelles Nachladen.
+**Updates:** in der App unter **Settings → Updates**. Polarfirn lädt nur von dieser Seite und prüft die Prüfsumme.
 
 ---
 
 ## FAQ
 
-**Ist das wirklich kostenlos?** Ja. Keine Pro‑Version, kein Abo, keine In‑App‑Käufe.
+**Kostet das was?** Nein. Kein Abo, keine Pro‑Version.
 
-**Warnt mein Virenscanner?** Möglich — Tuning‑Tools ändern Registry/Dienste und die `.exe` ist nicht teuer signiert. Das ist ein Fehlalarm; ggf. eine Ausnahme setzen.
+**Sammelt Polarfirn Daten?** Nein. Die App fragt nur hier auf GitHub nach Updates, und der Netzwerktest pingt bekannte Server an. Alte Versionen (bis 0.3.8) haben sich beim Start beim Entwickler angemeldet. Das ist seit 0.5.0 komplett entfernt.
 
-**Sammelt Zenith Daten?** Diese geteilte Version registriert sich beim Start einmal beim Entwickler (dein Windows-Name + PC-Name) — damit er sieht, dass sie genutzt wird, und eine geteilte Kopie bei Bedarf sperren kann. Sonst nichts: keine weitere Telemetrie, keine Werbung, keine Cloud-Konten.
+**Warnt mein Virenscanner?** Das kann passieren: Die Datei ist nicht signiert, und Tuning‑Tools ändern Windows‑Einstellungen. Die Prüfsumme (SHA‑256) steht in der `update-dist.json` bei jedem Release.
 
-**Läuft auf Windows 10?** Ja, Windows 10 & 11 (64‑bit).
+**Läuft es auf Windows 10?** Gedacht für Windows 10 und 11 (64 Bit), getestet auf Windows 11.
 
 ---
 
 <div align="center">
-<sub>Dieses Repo enthält nur die veröffentlichten Binärdateien für den Auto‑Updater. Der Quellcode ist privat.</sub>
+<sub>Hier liegen nur die fertigen Versionen. Der Quellcode ist privat.</sub>
 </div>
