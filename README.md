@@ -31,6 +31,8 @@ Frag einfach: **„Warum ist mein PC langsam?“**, **„Mach alles Empfohlene�
 - **Kennt nur deinen PC.** Yuki hat eine feste Liste von Aufgaben und kann nichts anderes. Tricks helfen nicht.
 - **Läuft auf deinem PC.** Keine Cloud, kein Konto.
 - **Hört auf den Namen, wenn du willst.** Von Haus aus ist das Mikrofon aus. Schaltest du es ein, lädt Polarfirn einmal etwa 60 MB. Ton wird nicht gespeichert und nicht verschickt.
+- **Hat eine Stimme, wenn du willst.** Ruf „Yuki“ und sie antwortet mit deinem Wort oder einem Sound, weiblich oder männlich. Die Stimme ist von einer KI und läuft auf deinem PC (einmal etwa 380 MB laden).
+- **Kontrolliert sich selbst.** Stimmt nach einer Änderung Bild, Ton, Internet oder Taskleiste nicht mehr, nimmt Yuki sie zurück und sagt es dir.
 - **Stört nicht beim Spielen.** Eine kleine Karte unten rechts zeigt, was Yuki versteht.
 
 <div align="center">
@@ -88,7 +90,7 @@ Polarfirn startet mit Windows und bleibt neben der Uhr, auch wenn das Fenster zu
 
 **Sammelt Polarfirn Daten?** Nein. Ins Internet geht die App nur dafür:
 - nachsehen, ob es hier auf GitHub ein Update gibt
-- das Sprachpaket laden, falls du Yuki zuhören lässt
+- die Sprachpakete laden, falls du Yuki zuhören oder sprechen lässt
 - Netzwerktest und Treibersuche, wenn du sie startest
 
 Alte Versionen (bis 0.3.8) haben sich beim Start beim Entwickler angemeldet. Das ist seit 0.5.0 komplett entfernt.
