@@ -101,6 +101,9 @@ Polarfirn ist noch **nicht signiert**. Windows kennt den Herausgeber deshalb nic
 - nachsehen, ob es hier auf GitHub ein Update gibt
 - die Sprachpakete laden, falls du Yuki zuhören oder sprechen lässt
 - Netzwerktest und Treibersuche, wenn du sie startest
+- einmal mitzählen, aber nur wenn du beim ersten Start „Ja“ sagst (ab 0.9.2)
+
+**Was heißt „mitzählen“?** Polarfirn lädt ein einziges Mal [eine winzige Textdatei](https://github.com/polarfirn/Polarfirn/releases/tag/zaehler-1) von GitHub und wirft sie sofort weg. GitHub zählt dabei eins dazu, so sehen wir, wie viele Leute Polarfirn wirklich benutzen. Über dich und deinen PC wird nichts mitgeschickt. GitHub sieht wie bei jedem Download deine IP‑Adresse, wir nicht. Bei „Nein“ passiert nichts, und alles funktioniert genauso.
 
 Alte Versionen (bis 0.3.8) haben sich beim Start beim Entwickler angemeldet. Das ist seit 0.5.0 komplett entfernt.
 
