@@ -10,13 +10,13 @@
 [![Downloads](https://img.shields.io/github/downloads/Liamro11/Polarfirn/total?label=Downloads&color=5EEBB5&style=for-the-badge)](https://github.com/Liamro11/Polarfirn/releases)
 ![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-A98BFF?style=for-the-badge)
 
-### [⬇️  Polarfirn für Windows herunterladen](https://github.com/Liamro11/Polarfirn/releases/latest/download/Zenith-dist.exe)
+### [⬇️  Polarfirn für Windows herunterladen](https://github.com/Liamro11/Polarfirn/releases/latest/download/Polarfirn.exe)
 
 <sub>Eine einzige `.exe` · kein Installer · keine .NET‑Runtime nötig</sub>
 
 </div>
 
-> **Neuer Name:** Polarfirn hieß früher **Zenith**. Die Datei heißt beim Download noch `Zenith-dist.exe`, damit alte Versionen ihr Update finden. Einstellungen und Verlauf werden übernommen.
+> **Neuer Name:** Polarfirn hieß früher **Zenith**. Bei den Versionen liegt deshalb auch eine `Zenith-dist.exe`. Das ist dieselbe Datei, nur für die Updates alter Versionen. Einstellungen und Verlauf werden übernommen.
 
 <div align="center">
 <img src="assets/overview.png" alt="Startseite" width="88%" />
@@ -76,9 +76,18 @@ Polarfirn startet mit Windows und bleibt neben der Uhr, auch wenn das Fenster zu
 
 ## Installation
 
-1. **[Polarfirn herunterladen](https://github.com/Liamro11/Polarfirn/releases/latest/download/Zenith-dist.exe)**
-2. Doppelklick. Die `.exe` ist nicht signiert, deshalb kann **SmartScreen** warnen: **Weitere Informationen → Trotzdem ausführen**.
+1. **[Polarfirn herunterladen](https://github.com/Liamro11/Polarfirn/releases/latest/download/Polarfirn.exe)**
+2. Doppelklick. Windows kann jetzt warnen (**SmartScreen**), siehe unten. Weiter geht es mit **Weitere Informationen → Trotzdem ausführen**.
 3. Die Abfrage nach Adminrechten bestätigen. Ohne sie kann Polarfirn keine Windows‑Einstellungen ändern.
+
+### Warum warnt Windows?
+
+Polarfirn ist noch **nicht signiert**. Windows kennt den Herausgeber deshalb nicht und warnt. Eine Signatur kostet Geld und kommt später. Bis dahin geht es nur so.
+
+**Du musst mir nicht blind vertrauen, prüf es selbst:**
+- **Virenscan:** Lade die Datei bei [VirusTotal](https://www.virustotal.com) hoch. Dort prüfen sie viele Virenscanner auf einmal. Einzelne können bei Tuning-Tools Fehlalarm geben.
+- **Prüfsumme:** In PowerShell `Get-FileHash .\Polarfirn.exe` eingeben und mit dem Wert `sha256` in der `update-dist.json` beim Release vergleichen. Gleich heißt: Die Datei ist unverändert.
+- **Nur von hier laden.** Kopien von anderen Seiten sind nicht von mir.
 
 **Updates:** in der App unter **Einstellungen → Updates**. Polarfirn lädt nur von dieser Seite und prüft die Prüfsumme.
 
